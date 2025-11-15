@@ -120,6 +120,8 @@ function ClubDashboard() {
                 </button>
               </div>
             ))}
+
+            
           </div>
         ) : (
           <p>You have not created any events yet.</p>
